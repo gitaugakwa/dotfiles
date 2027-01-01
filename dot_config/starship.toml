@@ -1,0 +1,27 @@
+add_newline = true
+
+palette = "catppuccin_mocha"
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+style = "bold lavender"
+
+[git_branch]
+style = "bold mauve"
+
+[git_status]
+style = "bold peach"
+
+[cmd_duration]
+min_time = 2000
+style = "yellow"
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
+
+[palettes.catppuccin_mocha]
+lavender = "#b4befe"
+mauve = "#cba6f7"
+peach = "#fab387"

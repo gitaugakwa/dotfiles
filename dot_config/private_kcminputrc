@@ -1,0 +1,13 @@
+[Libinput][10182][301][GXTP7936:00 27C6:012D]
+Enabled=false
+
+[Libinput][1267][13102][ELAN06E8:00 04F3:332E Mouse]
+NaturalScroll=false
+PointerAccelerationProfile=1
+
+[Libinput][1267][13102][ELAN06E8:00 04F3:332E Touchpad]
+MiddleButtonEmulation=true
+NaturalScroll=true
+PointerAcceleration=0.050
+PointerAccelerationProfile=2
+ScrollFactor=0.3

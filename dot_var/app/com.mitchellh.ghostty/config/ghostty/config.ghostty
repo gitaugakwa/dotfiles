@@ -1,0 +1,30 @@
+# Shell
+command = /home/linuxbrew/.linuxbrew/bin/fish
+
+# Appearance
+theme = Catppuccin Mocha
+font-size = 12
+
+# Window
+# window-decoration = false
+window-padding-x = 12
+window-padding-y = 10
+window-padding-balance = true
+
+# Background
+background-opacity = 0.96
+
+# Cursor
+cursor-style = block
+cursor-style-blink = false
+
+# Mouse
+mouse-hide-while-typing = true
+
+# Behaviour
+copy-on-select = clipboard
+confirm-close-surface = true
+quit-after-last-window-closed = true
+
+# Scrollback (50 MB)
+scrollback-limit = 50000000
