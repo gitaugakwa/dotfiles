@@ -9,6 +9,7 @@ Personal dotfiles, managed with [chezmoi](https://www.chezmoi.io/).
 - Desktop: niri, DMS, GTK 3/4, Qt6ct, xsettingsd, KDE Plasma settings
 - Tools: vim, htop, opencode, herdr, dsearch
 - Packages: `Brewfile` listing Homebrew formulae, casks and Flatpak apps
+- Windows packages: `scoopfile.json`, a Scoop export (restore with `scoop import scoopfile.json`, refresh with `scoop export > scoopfile.json`)
 
 ## Install on a new machine
 

@@ -1,5 +1,6 @@
 README.md
 Brewfile
+scoopfile.json
 
 {{ if ne .chezmoi.os "windows" }}
 # Windows-only files
