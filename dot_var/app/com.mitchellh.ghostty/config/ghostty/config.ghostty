@@ -22,7 +22,7 @@ cursor-style-blink = false
 mouse-hide-while-typing = true
 
 # Behaviour
-copy-on-select = clipboard
+# copy-on-select = clipboard
 confirm-close-surface = true
 quit-after-last-window-closed = true
 

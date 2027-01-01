@@ -10,5 +10,48 @@
     "lock",
     "suspend",
     "restart"
-  ]
+  ],
+  "dashOptions": {
+    "weather": {
+      "widgets": [
+        {
+          "id": "conditions",
+          "w": 2,
+          "h": 2,
+          "tone": "primary",
+          "city": false
+        },
+        {
+          "id": "readings",
+          "w": 2,
+          "h": 2,
+          "tone": ""
+        },
+        {
+          "id": "hourly",
+          "w": 4,
+          "h": 2,
+          "forecast": "chart"
+        },
+        {
+          "id": "daily",
+          "w": 4,
+          "h": 2,
+          "forecast": "chart"
+        },
+        {
+          "id": "precipitation",
+          "w": 1,
+          "h": 2,
+          "graphics": true,
+          "tone": ""
+        }
+      ]
+    }
+  },
+  "useAutoLocation": false,
+  "batteryScaleToChargeLimit": false,
+  "clipboardSize": "compact",
+  "clockDateFormat": "dddd, MMMM d",
+  "mouseMiddleEmulation": false
 }
