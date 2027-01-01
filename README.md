@@ -36,7 +36,4 @@ After installing or removing something, refresh the list from the repo folder:
 brew bundle dump --force --file=Brewfile
 ```
 
-A fresh dump drops the `url:` on the Ghostty Flatpak line; keep it, since a new
-machine needs it to add that remote.
-
 Secrets, tokens and machine state are deliberately left out.
