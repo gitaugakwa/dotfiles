@@ -1,0 +1,15 @@
+[user]
+	name = Gitau Gakwa
+[init]
+	defaultBranch = main
+[push]
+	autoSetupRemote = true
+[fetch]
+	prune = true
+[branch]
+	sort = -committerdate
+[rebase]
+	autoStash = true
+	autoSquash = true
+[include]
+	path = ~/.gitconfig.local
