@@ -4,4 +4,5 @@ Brewfile
 {{ if ne .chezmoi.os "windows" }}
 # Windows-only files
 AppData
+Documents
 {{ end }}
