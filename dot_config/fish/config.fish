@@ -11,7 +11,7 @@ if status is-interactive
     starship init fish | source
 
     # Directory navigation
-    zoxide init fish | source
+    zoxide init --cmd cd fish | source
 
     # Fuzzy finder
     fzf --fish | source
