@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Installs everything in the Brewfile (Homebrew formulae, casks and Flatpaks).
+# chezmoi re-runs this whenever the Brewfile changes.
+# Brewfile hash: {{ include "Brewfile" | sha256sum }}
+set -euo pipefail
+
+if ! command -v brew >/dev/null 2>&1; then
+  if [ -x /home/linuxbrew/.linuxbrew/bin/brew ]; then
+    eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+  else
+    echo "Homebrew is not installed; skipping package install. See https://brew.sh" >&2
+    exit 0
+  fi
+fi
+
+brew bundle install --no-upgrade --file="{{ .chezmoi.sourceDir }}/Brewfile"
