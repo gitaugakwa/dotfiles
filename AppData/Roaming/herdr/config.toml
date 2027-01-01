@@ -1,0 +1,13 @@
+onboarding = false
+
+[ui.toast]
+delivery = "system"
+
+[theme]
+name = "catppuccin"
+auto_switch = false
+
+[terminal]
+default_shell = 'C:\Users\DOUG\scoop\shims\nu.exe'
+shell_mode = "auto"
+new_cwd = "follow"

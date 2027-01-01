@@ -1,1 +1,13 @@
 onboarding = false
+
+[ui.toast]
+delivery = "system"
+
+[theme]
+name = "catppuccin"
+auto_switch = false
+
+[terminal]
+default_shell = '/home/linuxbrew/.linuxbrew/bin/fish'
+shell_mode = "auto"
+new_cwd = "follow"
