@@ -64,7 +64,7 @@ brew "opencode"
 # High performance and flexible authorization/permission engine
 brew "openfga"
 # Development kit for the Java programming language
-brew "openjdk"
+brew "openjdk@25", link: true
 # Object-relational database system
 brew "postgresql@19", link: true
 # Cloud native development platform
@@ -115,7 +115,15 @@ flatpak "app.zen_browser.zen"
 flatpak "com.brave.Browser"
 flatpak "com.gitbutler.gitbutler"
 flatpak "com.github.d4nj1.tlpui"
+flatpak "com.google.Chrome"
 flatpak "com.mitchellh.ghostty", remote: "adonm-ghostty", url: "https://adonm.github.io/ghostty-flatpak/repo/"
+flatpak "com.obsproject.Studio"
+flatpak "com.usebruno.Bruno"
 flatpak "dev.zed.Zed"
+flatpak "io.mpv.Mpv"
+flatpak "md.obsidian.Obsidian"
+flatpak "net.ankiweb.Anki"
+flatpak "net.dashbeam.DashBeam"
 flatpak "org.ladybird.Ladybird", remote: "ladybird", url: "https://flatpak.ladybird.org/repo/"
 flatpak "org.localsend.localsend_app"
+flatpak "org.videolan.VLC"
