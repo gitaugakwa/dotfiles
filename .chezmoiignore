@@ -7,3 +7,8 @@ scoopfile.json
 AppData
 Documents
 {{ end }}
+
+{{ if eq .chezmoi.os "windows" }}
+# Linux-only files
+.config/environment.d
+{{ end }}
